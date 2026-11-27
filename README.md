@@ -21,7 +21,8 @@ Demo login: **admin / admin**
 
 ```bash
 npm install
-cp .env.example .env.local
+Copy-Item .env.example .env.local   # PowerShell
+# cp .env.example .env.local        # macOS / Linux
 npm run dev
 ```
 
