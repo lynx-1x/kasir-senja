@@ -296,7 +296,7 @@ export function PosScreen({ cashier }: { cashier: string }) {
         </section>
 
         <aside className="hidden lg:block">
-          <div className="sticky top-24 h-[calc(100dvh-7rem)]">
+          <div className="sticky top-24 h-[calc(100dvh-12rem)]">
             <CartContents
               lines={cart}
               subtotal={totals.subtotal}

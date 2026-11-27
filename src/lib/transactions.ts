@@ -143,8 +143,6 @@ export function saveTransaction(transaction: Transaction): void {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
     window.dispatchEvent(new Event(TRANSACTIONS_EVENT));
   } catch {
-    // Local storage can be unavailable (private mode / quota). The sale still
-    // completes in the current session; only persistence is skipped.
   }
 }
 
@@ -155,7 +153,6 @@ export function clearTransactions(): void {
     window.localStorage.removeItem(STORAGE_KEY);
     window.dispatchEvent(new Event(TRANSACTIONS_EVENT));
   } catch {
-    // Ignore storage errors.
   }
 }
 
