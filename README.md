@@ -118,12 +118,5 @@ src/
     types.ts                # tipe bersama
 ```
 
-## Catatan keamanan dan batasan
-
-Ini adalah demo yang siap dipakai untuk presentasi atau tugas, bukan sistem produksi penuh.
-
-- Kredensial disimpan sebagai environment variable, bukan database pengguna.
-- Transaksi hanya tersimpan di browser perangkat yang dipakai. Data tidak tersinkron antar perangkat dan bisa hilang jika storage dibersihkan.
-- Pembayaran QRIS/debit adalah konfirmasi manual, belum terhubung ke payment gateway.
-- Belum ada manajemen stok, multi-kasir, diskon, atau laporan penjualan lanjutan.
-- Untuk produksi: gunakan database, hash password, rate limiting, dan secret yang kuat.
+## Link Vercell Web App:
+https://kasir-senja.vercel.app
